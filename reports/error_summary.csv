@@ -1,0 +1,8 @@
+error_type,cause_group,count
+False positive,Stayer with high-risk profile (month-to-month + fiber),156
+False positive,Borderline probability (0.40-0.60),73
+False negative,Churner with loyal-looking profile (long contract or tenure > 24),39
+False positive,Stayer with short tenure (< 12 months),37
+False negative,Borderline probability (0.40-0.60),24
+False negative,Churner with low-risk services/pricing profile,13
+False positive,Other stayer flagged as churn,4

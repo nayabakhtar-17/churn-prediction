@@ -1,0 +1,126 @@
+{
+  "random_state": 42,
+  "n_train": 5634,
+  "n_test": 1409,
+  "churn_rate_overall": 0.2653698707936959,
+  "targets": {
+    "f1": 0.65,
+    "recall": 0.65
+  },
+  "selected_model": "Random Forest",
+  "selection_rule": "highest 5-fold validation F1 on the training set",
+  "selected_meets_f1_target": false,
+  "selected_meets_recall_target": true,
+  "decision_threshold": 0.5,
+  "latency_ms": {
+    "single_customer_ms": 319.3,
+    "batch_1000_ms": 451.67
+  },
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4"
+  },
+  "models": [
+    {
+      "model": "Baseline (majority class)",
+      "best_params": {},
+      "train_f1": 0.0,
+      "cv_f1": 0.0,
+      "fit_seconds": 0.0,
+      "accuracy": 0.7345635202,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          1035,
+          0
+        ],
+        [
+          374,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "best_params": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "train_f1": 0.6338125876,
+      "cv_f1": 0.6289403607,
+      "fit_seconds": 36.8,
+      "accuracy": 0.7416607523,
+      "precision": 0.508650519,
+      "recall": 0.7860962567,
+      "f1": 0.6176470588,
+      "roc_auc": 0.8406597949,
+      "confusion_matrix": [
+        [
+          751,
+          284
+        ],
+        [
+          80,
+          294
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "best_params": {
+        "class_weight": "balanced",
+        "max_depth": 10,
+        "min_samples_leaf": 50
+      },
+      "train_f1": 0.6480165187,
+      "cv_f1": 0.6253234185,
+      "fit_seconds": 51.3,
+      "accuracy": 0.7487579844,
+      "precision": 0.5174825175,
+      "recall": 0.7914438503,
+      "f1": 0.6257928118,
+      "roc_auc": 0.8312614637,
+      "confusion_matrix": [
+        [
+          759,
+          276
+        ],
+        [
+          78,
+          296
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "best_params": {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "train_f1": 0.6902487368,
+      "cv_f1": 0.6359340996,
+      "fit_seconds": 94.2,
+      "accuracy": 0.75443577,
+      "precision": 0.5246478873,
+      "recall": 0.7967914439,
+      "f1": 0.6326963907,
+      "roc_auc": 0.8429602935,
+      "confusion_matrix": [
+        [
+          765,
+          270
+        ],
+        [
+          76,
+          298
+        ]
+      ]
+    }
+  ],
+  "n_errors_selected_model": 346
+}

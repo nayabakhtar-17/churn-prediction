@@ -1,0 +1,47 @@
+feature,importance
+cat__Contract_Month-to-month,0.1377912974313172
+num__tenure,0.1252879428239718
+num__TotalCharges,0.08224695540377737
+cat__Contract_Two year,0.0809595560881082
+cat__OnlineSecurity_No,0.06636323315001223
+cat__TechSupport_No,0.05631779235300046
+num__MonthlyCharges,0.0543329167494401
+cat__InternetService_Fiber optic,0.05015819141339369
+cat__PaymentMethod_Electronic check,0.041610079046675526
+cat__Contract_One year,0.02558804795926699
+cat__InternetService_DSL,0.022860561544363868
+cat__OnlineBackup_No,0.021426318402974525
+cat__OnlineSecurity_Yes,0.017512805276023207
+cat__StreamingTV_No internet service,0.01326841861050768
+cat__DeviceProtection_No,0.012655157266080722
+cat__DeviceProtection_No internet service,0.012349078299265572
+cat__StreamingMovies_No internet service,0.011937551236279775
+cat__TechSupport_Yes,0.011869672391059757
+cat__TechSupport_No internet service,0.01167659974491638
+cat__PaperlessBilling_Yes,0.009547105738998097
+cat__PaperlessBilling_No,0.009378357404915343
+cat__OnlineSecurity_No internet service,0.009139885229979038
+cat__InternetService_No,0.008933832791129335
+cat__OnlineBackup_No internet service,0.008528886022083912
+cat__Partner_No,0.006136848994706114
+cat__OnlineBackup_Yes,0.005957239030881824
+cat__Dependents_No,0.005919850089854049
+cat__StreamingMovies_Yes,0.005839867201248177
+cat__PaymentMethod_Credit card (automatic),0.005675546243019887
+cat__StreamingTV_Yes,0.00536377276521171
+cat__StreamingMovies_No,0.004993525181504188
+cat__Partner_Yes,0.004966827022346043
+cat__gender_Male,0.004922320438444697
+cat__MultipleLines_Yes,0.0048562273809731205
+cat__PaymentMethod_Bank transfer (automatic),0.004835441662319929
+cat__StreamingTV_No,0.00481787443628949
+cat__MultipleLines_No,0.004551509123381731
+cat__Dependents_Yes,0.0044892499854970284
+cat__gender_Female,0.004411852651288644
+cat__DeviceProtection_Yes,0.003934539112439125
+cat__PaymentMethod_Mailed check,0.0037026373830325
+cat__SeniorCitizen_No,0.0031644985396912725
+cat__SeniorCitizen_Yes,0.0031635170666199936
+cat__MultipleLines_No phone service,0.0022720217286392556
+cat__PhoneService_No,0.002252001817965149
+cat__PhoneService_Yes,0.0020325897671050973

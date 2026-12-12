@@ -7,7 +7,7 @@ A Streamlit dashboard that predicts which telecom customers may cancel their ser
 retention work. Users can enter one customer or upload a CSV, and see the predicted class, the churn probability,
 and summary charts.
 
-**Live demo:** TODO paste the Streamlit link here
+**Live demo:** https://churn-prediction-2e5wtxb8whhnfrsw5pcbnu.streamlit.app/
 **Demo video:** TODO paste the link here
 
 ## Quick start (Windows Command Prompt)

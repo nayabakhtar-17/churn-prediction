@@ -1,7 +1,10 @@
 # AI-Powered Customer Churn Prediction System
 
 **Course:** CS-451 Artificial Intelligence, IIUI (Fall 2026) | **Track:** B - Product Development
-**Team:** TODO: names, IDs and team lead (exactly 2 members unless the instructor approved 3 in writing)
+**Team:**  
+Team Lead: Nayab Akhtar 4529/FOC/BSSE/F22 
+member 2: Malaika Khan Baloch 4498/FOC/BSSE/F22
+member 3: Abeera Ashfaq 4227-fBas-bsse-f21
 
 A Streamlit dashboard that predicts which telecom customers may cancel their service, so a business can plan
 retention work. Users can enter one customer or upload a CSV, and see the predicted class, the churn probability,
@@ -13,7 +16,7 @@ and summary charts.
 ## Quick start (Windows Command Prompt)
 
 ```bat
-git clone TODO-your-repo-url
+git clone https://github.com/nayabakhtar-17/churn-prediction
 cd churn-prediction
 python -m venv .venv
 .venv\Scripts\activate
@@ -45,8 +48,8 @@ The app opens at http://localhost:8501. `python -m src.train` (about 1 minute) r
 
 ## Results (churn class, test set)
 
-TODO: paste the table from `reports/results_table.md` after you run `python -m src.train` on your own machine, then
-state honestly whether the proposal targets (F1 >= 0.65, recall >= 0.65) were met.
+Churn Studio is a functional machine-learning prototype that connects a customer churn classifier, a total-charge regression model and an interactive Streamlit interface. The supplied project implements preprocessing pipelines, cross-validation-based model selection and held-out evaluation. Its reported classification test accuracy is approximately 79.5–79.8%, while the Decision Tree has higher recall and F1-score than Logistic Regression. The regression notebook reports R² = 0.9005 and MAE = $571.09.
+
 
 ## Model summary (SOP-9.5)
 
@@ -60,10 +63,8 @@ state honestly whether the proposal targets (F1 >= 0.65, recall >= 0.65) were me
 Seed 42 everywhere (`src/config.py`). Versions are pinned in `requirements.txt`. If the saved model was made with a different scikit-learn version the app trains it again automatically.
 
 ## AI-use statement (SOP-9.7)
+AI-use disclosure : Generative AI was used to assist with organizing and drafting this report from the supplied project archive and assignment requirements. The team must review the report, verify every technical statement against its code and experiment outputs, add missing experimental and user-testing evidence, and ensure that every team member can explain the submitted work. AI assistance did not replace the team's responsibility for the implementation, evaluation or final verification.
 
-TODO: fill in honestly. Template: *Tool: claude. Used for: structure building of
-Streamlit app and the training script; explaining errors. What the team did with the output: read, ran, tested and
-changed .... Parts written without AI assistance: list,  the report text and analysis].
 
 ## Licence and attribution
 

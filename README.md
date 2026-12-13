@@ -61,9 +61,9 @@ Seed 42 everywhere (`src/config.py`). Versions are pinned in `requirements.txt`.
 
 ## AI-use statement (SOP-9.7)
 
-TODO: fill in honestly. Template: *Tool: [name and version]. Used for: [for example, drafting the first version of the
-Streamlit app and the training script; explaining errors]. What the team did with the output: [read, ran, tested and
-changed ...]. Parts written without AI assistance: [list, for example the report text and analysis].*
+TODO: fill in honestly. Template: *Tool: claude. Used for: structure building of
+Streamlit app and the training script; explaining errors. What the team did with the output: read, ran, tested and
+changed .... Parts written without AI assistance: list,  the report text and analysis].
 
 ## Licence and attribution
 

@@ -8,7 +8,7 @@ retention work. Users can enter one customer or upload a CSV, and see the predic
 and summary charts.
 
 **Live demo:** https://churn-prediction-2e5wtxb8whhnfrsw5pcbnu.streamlit.app/
-**Demo video:** TODO paste the link here
+**Demo video:** https://drive.google.com/file/d/136HV7s1MmesFGQ-3sxHKsr--MxuMAN4Y/view?usp=drivesdk
 
 ## Quick start (Windows Command Prompt)
 
